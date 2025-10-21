@@ -6,4 +6,3 @@ Proje, iki farklı iletişim modeliyle yapılandırılmıştır:
 
 - **Webhook** tabanlı iletişim
 - **RabbitMQ** tabanlı mesaj kuyruğu sistemi
-# shopping-microservice
